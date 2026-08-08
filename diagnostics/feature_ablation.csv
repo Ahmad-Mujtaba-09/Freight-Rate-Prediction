@@ -1,0 +1,6 @@
+removed,features,cv_wmape_pct,delta_vs_full,verdict
+(none — full feature set),15,5.3591,0.0,baseline
+coord_suspect,14,5.4216,0.0625,KEEP
+weight_is_missing,14,5.3373,-0.0218,SAFE TO DROP
+circuity_ratio_capped,14,5.3186,-0.0404,SAFE TO DROP
+pickup_region + delivery_region,13,5.5103,0.1513,KEEP

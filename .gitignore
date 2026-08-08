@@ -1,0 +1,71 @@
+# ---------------------------------------------------------------------------
+# Files provided by Spotter
+# ---------------------------------------------------------------------------
+/train-test.csv
+/validation.csv
+/december-chart-inputs.csv
+/validation-predictions-template.csv
+/score.py
+/requirements.txt
+/readme.md
+/freight-rate-ml-assessment.pdf
+
+# ---------------------------------------------------------------------------
+# Generated data
+#
+# ~28 MB of intermediate CSVs, fully reproducible in about 15 seconds
+#   python run_pipeline.py --only clean features
+# ---------------------------------------------------------------------------
+/data/
+
+# ---------------------------------------------------------------------------
+# Notebook
+# ---------------------------------------------------------------------------
+/src/analyze_clean.ipynb
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------------------------------------------------------------------------
+# Environments
+# ---------------------------------------------------------------------------
+venv/
+.venv/
+.venv-*/
+env/
+ENV/
+*.egg
+.python-version
+
+# ---------------------------------------------------------------------------
+# Editors and OS
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Word lock files, created while the report is open
+~$*.docx
+~$*.doc
+
+# ---------------------------------------------------------------------------
+# Run artifacts
+# ---------------------------------------------------------------------------
+*.log
+pipeline.log
+catboost_info/

@@ -1,0 +1,21 @@
+# Dependencies for building the solution (src/ + run_pipeline.py).
+#
+# Kept separate from requirements.txt, which is Spotter's scorer requirement file
+# and is left exactly as shipped. Note that the scorer pins pandas<3; if you run
+# score.py in this same environment, hold pandas below 3.0.
+#
+#   pip install -r requirements-ml.txt
+#
+# Verified against: pandas 2.2 / 3.0.3, numpy 1.26 / 2.5.1, lightgbm 4.6.0,
+# catboost 1.2.10, matplotlib 3.8 / 3.11.
+
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+lightgbm>=4.0
+catboost>=1.2
+python-docx>=1.1        # only for src/build_report.py
+
+# Optional — only needed to open/execute src/analyze_clean.ipynb.
+# nbformat>=5.9
+# jupyter>=1.0

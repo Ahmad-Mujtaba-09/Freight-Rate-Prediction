@@ -1,0 +1,7 @@
+model,features,cv_wmape_pct,wmape_spread,wmape_min,wmape_max,rmse_usd,mae_usd,vs_floor_pct_pts,note
+mean predictor,0,47.9691,0.8776,47.549,48.4266,1598.2,1154.82,0.0,floor; ignores every feature
+distance-only,1,8.2099,2.2477,7.5472,9.7949,670.8,198.02,39.7592,single feature
+LightGBM (default),15,6.86,1.4656,6.1605,7.6262,661.51,165.4,41.1091,
+LightGBM (tuned),15,6.264,1.5032,5.538,7.0412,653.92,151.05,41.7051,"{'num_leaves': 31, 'learning_rate': 0.03, 'min_child_samples': 20}"
+CatBoost (default),15,5.3779,2.1143,4.3517,6.4659,649.31,129.81,42.5912,
+CatBoost (tuned),15,5.3591,2.1075,4.3345,6.442,648.07,129.36,42.61,"{'depth': 6, 'learning_rate': 0.03, 'l2_leaf_reg': 12.0}"

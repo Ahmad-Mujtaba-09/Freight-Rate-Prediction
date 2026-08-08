@@ -1,0 +1,3 @@
+variant,cold_city_wmape_pct,rows_scored,folds
+with regions,5.5239,2547,5
+without regions,5.4779,2547,5
